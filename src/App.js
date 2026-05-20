@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import AboutMe, {Home,Footer,ButtonA,LabelList}from './components/components1'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Navbar from './components/Navbar';
+import React from 'react';
+import Counter from './components/stateA';
 
 function App() {
+  const names=["Jason","Alice","Midas"];
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Navbar></Navbar>
+      <Counter></Counter>
+      <ButtonA name="Jason" age="12" onClick={()=>alert('按钮按下')}></ButtonA>
+      <LabelList items={names}></LabelList>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<AboutMe />} />
+        <Route path="/footer" element={<Footer />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
 export default App;

@@ -1,0 +1,21 @@
+nav{
+    align-items: center;
+    text-align: center;
+    display:inline-block;
+    margin: 40px 0 0 0;
+    width: 100%;
+}
+.a{
+    width: fit-content;
+    text-align: center;
+    color: #1d1000;
+    font-size: 24px;
+    font-weight: bold;
+    user-select: none;
+    margin: 0px 32px 0px 32px;
+    padding: 0;
+    text-decoration-line: none;
+}
+.a:hover{
+    color: #87643d;
+}

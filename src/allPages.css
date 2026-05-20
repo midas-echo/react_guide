@@ -1,0 +1,10 @@
+/* 用于规定body和iframe样式
+因为这两个元素的样式在大量页面中都是相同的 */
+body{
+    background-color:#ffe9cc;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}

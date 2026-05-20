@@ -1,4 +1,5 @@
-.App {
+/* react 自带的样式 */
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +36,56 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+/* 自定义的样式 */
+.me{
+    margin: 40px 0 60px 0;
+    padding: 40px 80px 40px 40px;
+    align-items: center;
+    display: flex;
+    flex-direction:row;
+    border: 3px #1d1000 solid;
+    border-radius: 6px;
+    user-select: none;
+}
+.album{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+    margin-top: 60px;
+    background-color: white;
+    box-shadow: 2px 2px 2px gray;
+    padding: 20px;
+    user-select: none;
+}
+.album:hover{
+    box-shadow: 8px 8px 12px gray;
+}
+.albImg{
+    width: 500px;
+    object-fit: contain;
+}
+.albTxt{
+    padding: 0 40px 0 40px;
+    color: #1d1000;
+    font-size: 28px;
+    line-height: 56px;
+    font-weight: bolder;
+    text-align: center;
+}
+.contact{
+    font-weight: bolder;
+    border: 2px #1d1000 solid;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 10px 15px 10px 15px;
+    margin-top: 30px;
+    text-shadow: none;
+}
+.contact:hover{
+    color: #87643d;
+    border: 2px #87643d solid;
 }
